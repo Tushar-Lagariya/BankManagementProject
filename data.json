@@ -1,0 +1,18 @@
+[
+    {
+        "Name": "Tushar Lagariya",
+        "Age": 20,
+        "Email": "tushar@gmail.com",
+        "Pin": 1221,
+        "AccNo": "JFB700!",
+        "Balance": 0
+    },
+    {
+        "Name": "abc",
+        "Age": 18,
+        "Email": "abc@gmail.com",
+        "Pin": 1234,
+        "AccNo": "DPO786%",
+        "Balance": 0
+    }
+]
